@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Portfólio de Maximilian Sabrit — estudante da ESPM apaixonado por Fotografia, Audiovisual e narrativa visual."
+  />
+  <title>Maximilian Sabrit — Portfólio</title>
+
+  <!-- Fallback tipográfico limpo para sistemas não-Apple -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#sobre">Ir para o conteúdo principal</a>
+
+  <!-- Navbar fixa com glassmorphism -->
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Navegação principal">
+      <a href="#sobre" class="brand" aria-label="Início — Maximilian Sabrit">
+        Maximilian Sabrit
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+        aria-label="Abrir menu de navegação"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <ul class="nav-links" id="nav-menu">
+        <li><a href="#sobre">Sobre Mim</a></li>
+        <li><a href="#autorais">Autorais</a></li>
+        <li><a href="#semestre">Semestre</a></li>
+        <li><a href="#materia">Matéria</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. Hero / Sobre Mim (#sobre) -->
+    <section id="sobre" class="section section-white hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <span class="eyebrow">Portfólio · ESPM</span>
+          <h1 class="hero-title">Maximilian Sabrit</h1>
+          <p class="hero-lead">Sou aluno da ESPM, adoro Fotografia.</p>
+          <p class="hero-subtitle">
+            Exploro a narrativa visual e o Audiovisual através da luz, do
+            enquadramento e do ritmo entre imagem em movimento e fotografia
+            autoral.
+          </p>
+          <div class="hero-actions">
+            <a href="#autorais" class="btn-primary">Explorar trabalhos</a>
+            <a href="#contato" class="btn-link">
+              Entrar em contato
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-media-wrap reveal" data-delay="120">
+          <figure class="card hero-card">
+            <div class="media-frame media-portrait is-lightboxable">
+              <img
+                src="./assets/EU.jpg"
+                alt="Retrato de Maximilian Sabrit"
+                data-caption="Maximilian Sabrit — Estudante da ESPM"
+                onerror="this.style.display='none'; this.parentElement.classList.add('is-missing');"
+              />
+              <div class="media-placeholder" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <rect x="3" y="4" width="18" height="16" rx="3" />
+                  <circle cx="9" cy="10" r="2" />
+                  <path d="M21 16l-5-4.5L7 20" />
+                </svg>
+                <span>./assets/EU.jpg</span>
+              </div>
+              <button
+                type="button"
+                class="zoom-badge"
+                aria-label="Ampliar retrato de Maximilian Sabrit"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
+                </svg>
+              </button>
+            </div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Trabalhos Autorais (#autorais) -->
+    <section id="autorais" class="section section-tinted">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="eyebrow">Explorações Pessoais</span>
+          <h2 class="section-title">Trabalhos Autorais</h2>
+          <p class="section-description">
+            Experimentos de traço, luz e composição que moldam o meu olhar
+            audiovisual.
+          </p>
+        </header>
+
+        <div class="bento-grid">
+          <!-- Card 1: VidA (destaque em largura/altura assimétrica) -->
+          <article class="card bento-card bento-featured reveal">
+            <div class="media-frame media-video">
+              <video
+                id="vida-video"
+                controls
+                muted
+                playsinline
+                preload="metadata"
+                aria-label="Animação em lineart VidA"
+              >
+                <source
+                  src="./assets/VidA.mp4"
+                  type="video/mp4"
+                  onerror="this.parentElement.style.display='none'; this.closest('.media-frame').classList.add('is-missing');"
+                />
+                Seu navegador não suporta a reprodução de vídeo HTML5.
+              </video>
+              <div class="media-placeholder" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <rect x="2.5" y="4.5" width="19" height="15" rx="3" />
+                  <polygon points="10,9 16,12 10,15" fill="currentColor" stroke="none" />
+                </svg>
+                <span>./assets/VidA.mp4</span>
+              </div>
+            </div>
+            <div class="card-body">
+              <span class="card-tag">Animação · Lineart</span>
+              <h3 class="card-title">VidA</h3>
+              <p class="card-text">
+                Usei a animação como ferramenta de estudo para aprender e
+                aperfeiçoar a técnica de <em>lineart</em>, explorando a fluidez
+                do traço, o peso da linha e o ritmo quadro a quadro.
+              </p>
+            </div>
+          </article>
+
+          <!-- Card 2: Foto1 -->
+          <article class="card bento-card reveal" data-delay="90">
+            <div class="media-frame media-landscape is-lightboxable">
+              <img
+                src="./assets/Foto1.jpg"
+                alt="Fotografia autoral Foto1"
+                data-caption="Foto1 — O olhar fotográfico aplicado ao Audiovisual"
+                onerror="this.style.display='none'; this.parentElement.classList.add('is-missing');"
+              />
+              <div class="media-placeholder" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <rect x="3" y="4" width="18" height="16" rx="3" />
+                  <circle cx="9" cy="10" r="2" />
+                  <path d="M21 16l-5-4.5L7 20" />
+                </svg>
+                <span>./assets/Foto1.jpg</span>
+              </div>
+              <button
+                type="button"
+                class="zoom-badge"
+                aria-label="Ampliar fotografia Foto1"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
+                </svg>
+              </button>
+            </div>
+            <div class="card-body">
+              <span class="card-tag">Fotografia Autoral</span>
+              <h3 class="card-title">Olhar &amp; Atmosfera</h3>
+              <p class="card-text">
+                A fotografia é formidável para o Audiovisual: é nela que o
+                olhar aprende a escolher o recorte exato, equilibrar o
+                enquadramento e construir atmosfera antes mesmo da câmera entrar
+                em movimento.
+              </p>
+            </div>
+          </article>
+
+          <!-- Card 3: Foto2 -->
+          <article class="card bento-card reveal" data-delay="180">
+            <div class="media-frame media-landscape is-lightboxable">
+              <img
+                src="./assets/Foto2.jpg"
+                alt="Fotografia autoral Foto2"
+                data-caption="Foto2 — Fotografia como base da linguagem audiovisual"
+                onerror="this.style.display='none'; this.parentElement.classList.add('is-missing');"
+              />
+              <div class="media-placeholder" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <rect x="3" y="4" width="18" height="16" rx="3" />
+                  <circle cx="9" cy="10" r="2" />
+                  <path d="M21 16l-5-4.5L7 20" />
+                </svg>
+                <span>./assets/Foto2.jpg</span>
+              </div>
+              <button
+                type="button"
+                class="zoom-badge"
+                aria-label="Ampliar fotografia Foto2"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
+                </svg>
+              </button>
+            </div>
+            <div class="card-body">
+              <span class="card-tag">Fotografia Autoral</span>
+              <h3 class="card-title">Luz &amp; Linguagem</h3>
+              <p class="card-text">
+                Cada clique educa a sensibilidade para luz, contraste e tempo —
+                elementos essenciais da linguagem audiovisual que transformam um
+                plano simples em narrativa.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Trabalhos do Semestre (#semestre) -->
+    <section id="semestre" class="section section-white">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="eyebrow">ESPM · Produção Acadêmica</span>
+          <h2 class="section-title">Trabalhos do Semestre</h2>
+          <p class="section-description">
+            Projetos desenvolvidos ao longo do semestre unindo fotografia,
+            experimentação audiovisual e escuta documental.
+          </p>
+        </header>
+
+        <div class="showcase-stack">
+          <!-- Item 1: Curso1 -->
+          <article class="card showcase-card reveal">
+            <div class="media-frame media-showcase is-lightboxable">
+              <img
+                src="./assets/Curso1.jpg"
+                alt="Projeto do semestre Curso1 na ESPM"
+                data-caption="Projeto do Semestre — Desenvolvimento na ESPM"
+                onerror="this.style.display='none'; this.parentElement.classList.add('is-missing');"
+              />
+              <div class="media-placeholder" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <rect x="3" y="4" width="18" height="16" rx="3" />
+                  <circle cx="9" cy="10" r="2" />
+                  <path d="M21 16l-5-4.5L7 20" />
+                </svg>
+                <span>./assets/Curso1.jpg</span>
+              </div>
+              <button
+                type="button"
+                class="zoom-badge"
+                aria-label="Ampliar imagem do projeto do semestre"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
+                </svg>
+              </button>
+            </div>
+            <div class="card-body showcase-body">
+              <span class="card-tag">Projeto do Semestre · ESPM</span>
+              <h3 class="card-title">Produção do Curso</h3>
+              <p class="card-text">
+                Registro de projeto desenvolvido ao longo do semestre na ESPM,
+                consolidando pesquisa visual, concepção estética e prática de
+                produção em equipe.
+              </p>
+            </div>
+          </article>
+
+          <!-- Item 2: Videoarte Ambiental -->
+          <article class="card showcase-card reveal">
+            <div class="media-frame media-embed">
+              <iframe
+                src="https://www.youtube.com/embed/DseGCAL8_No"
+                title="Videoarte Ambiental — Maximilian Sabrit"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <div class="card-body showcase-body">
+              <span class="card-tag">YouTube · Videoarte</span>
+              <h3 class="card-title">Videoarte Ambiental</h3>
+              <p class="card-text">
+                Realizei uma videoarte sobre o meio ambiente, explorando imagens,
+                texturas e montagem para provocar reflexão sobre a nossa relação
+                com a natureza.
+              </p>
+            </div>
+          </article>
+
+          <!-- Item 3: Entrevistas -->
+          <article class="card showcase-card reveal">
+            <div class="media-frame media-embed">
+              <iframe
+                src="https://www.youtube.com/embed/BsuqVeev5RU"
+                title="Entrevistas — Maximilian Sabrit"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <div class="card-body showcase-body">
+              <span class="card-tag">YouTube · Documental</span>
+              <h3 class="card-title">Entrevistas</h3>
+              <p class="card-text">
+                Entrevistei diversas pessoas, fazendo a elas perguntas profundas
+                para capturar respostas genuínas, pausas e emoções diante da
+                câmera.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Trabalhos da Matéria (#materia) -->
+    <section id="materia" class="section section-tinted">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="eyebrow">Disciplina · Entregas</span>
+          <h2 class="section-title">Trabalhos da Matéria</h2>
+          <p class="section-description">
+            Atividades práticas da disciplina — da criação visual à construção
+            deste próprio portfólio com apoio de Inteligência Artificial.
+          </p>
+        </header>
+
+        <div class="three-col-grid">
+          <!-- Card 1: Trab1 -->
+          <article class="card materia-card reveal">
+            <div class="media-frame media-square is-lightboxable">
+              <img
+                src="./assets/Trab1.jpg"
+                alt="Primeiro trabalho da disciplina Trab1"
+                data-caption="Trabalho 1 — Entrega da disciplina"
+                onerror="this.style.display='none'; this.parentElement.classList.add('is-missing');"
+              />
+              <div class="media-placeholder" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <rect x="3" y="4" width="18" height="16" rx="3" />
+                  <circle cx="9" cy="10" r="2" />
+                  <path d="M21 16l-5-4.5L7 20" />
+                </svg>
+                <span>./assets/Trab1.jpg</span>
+              </div>
+              <button
+                type="button"
+                class="zoom-badge"
+                aria-label="Ampliar imagem Trabalho 1"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
+                </svg>
+              </button>
+            </div>
+            <div class="card-body">
+              <span class="card-tag">Atividade 01</span>
+              <h3 class="card-title">Trabalho 1</h3>
+              <p class="card-text">
+                Primeiro trabalho desenvolvido para a disciplina, aplicando os
+                conceitos iniciais propostos em aula em uma entrega visual
+                prática.
+              </p>
+            </div>
+          </article>
+
+          <!-- Card 2: Trab2 -->
+          <article class="card materia-card reveal" data-delay="90">
+            <div class="media-frame media-square is-lightboxable">
+              <img
+                src="./assets/Trab2.jpg"
+                alt="Segundo trabalho da disciplina Trab2"
+                data-caption="Trabalho 2 — Entrega da disciplina"
+                onerror="this.style.display='none'; this.parentElement.classList.add('is-missing');"
+              />
+              <div class="media-placeholder" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <rect x="3" y="4" width="18" height="16" rx="3" />
+                  <circle cx="9" cy="10" r="2" />
+                  <path d="M21 16l-5-4.5L7 20" />
+                </svg>
+                <span>./assets/Trab2.jpg</span>
+              </div>
+              <button
+                type="button"
+                class="zoom-badge"
+                aria-label="Ampliar imagem Trabalho 2"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
+                </svg>
+              </button>
+            </div>
+            <div class="card-body">
+              <span class="card-tag">Atividade 02</span>
+              <h3 class="card-title">Trabalho 2</h3>
+              <p class="card-text">
+                Segundo trabalho da disciplina, aprofundando a experimentação
+                estética e o refinamento técnico na composição dos elementos.
+              </p>
+            </div>
+          </article>
+
+          <!-- Card 3: Este Site & IA -->
+          <article class="card materia-card materia-ai-card reveal" data-delay="180">
+            <div class="ai-visual-banner" aria-hidden="true">
+              <div class="ai-chip-row">
+                <span class="ai-pill">HTML5</span>
+                <span class="ai-pill">CSS3</span>
+                <span class="ai-pill">Prompts &amp; IA</span>
+              </div>
+              <div class="ai-prompt-preview">
+                <code>&lt;/&gt; portfolio --style apple-minimal</code>
+              </div>
+            </div>
+            <div class="card-body">
+              <span class="card-tag">Atividade 03 · Entrega Web</span>
+              <h3 class="card-title">Este Site &amp; IA</h3>
+              <p class="card-text">
+                Este próprio portfólio faz parte da entrega da matéria. Foi uma
+                experiência excelente gerar imagens com Inteligência Artificial
+                e aprender a estruturar <em>prompts</em> com clareza, intenção
+                estética e direção visual.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 5. Contato & Footer (#contato) -->
+  <footer id="contato" class="site-footer">
+    <div class="container">
+      <div class="footer-top reveal">
+        <div class="footer-heading">
+          <span class="eyebrow">Contato</span>
+          <h2 class="footer-title">Vamos conversar.</h2>
+          <p class="footer-subtitle">
+            Aberto a projetos audiovisuais, ensaios fotográficos e parcerias
+            criativas.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <div class="contact-item">
+            <span class="contact-label">E-mail</span>
+            <div class="email-row">
+              <a
+                href="mailto:maximilian.sabrit@acad.espm.br"
+                class="contact-value"
+              >
+                maximilian.sabrit@acad.espm.br
+              </a>
+              <button
+                type="button"
+                id="copy-email-btn"
+                class="copy-btn"
+                data-email="maximilian.sabrit@acad.espm.br"
+                aria-label="Copiar endereço de e-mail"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <rect x="9" y="9" width="11" height="11" rx="2" />
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                </svg>
+                <span class="copy-label">Copiar</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <span class="contact-label">GitHub</span>
+            <a
+              href="https://github.com/MaxHSR"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-value"
+            >
+              github.com/MaxHSR
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="current-year">2026</span> Maximilian Sabrit. ESPM.</p>
+        <a href="#top" class="back-to-top">Voltar ao topo ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal para fotografias -->
+  <div
+    id="lightbox"
+    class="lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-hidden="true"
+    aria-label="Visualização ampliada da fotografia"
+  >
+    <div class="lightbox-backdrop" data-close-lightbox></div>
+    <div class="lightbox-dialog">
+      <button
+        type="button"
+        class="lightbox-close"
+        aria-label="Fechar visualização"
+        data-close-lightbox
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M18 6L6 18M6 6l12 12" />
+        </svg>
+      </button>
+
+      <button
+        type="button"
+        class="lightbox-nav lightbox-prev"
+        aria-label="Fotografia anterior"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M15 18l-6-6 6-6" />
+        </svg>
+      </button>
+
+      <figure class="lightbox-figure">
+        <img id="lightbox-img" src="" alt="" />
+        <figcaption id="lightbox-caption" class="lightbox-caption"></figcaption>
+      </figure>
+
+      <button
+        type="button"
+        class="lightbox-nav lightbox-next"
+        aria-label="Próxima fotografia"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M9 18l6-6-6-6" />
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
